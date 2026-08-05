@@ -1,3 +1,3 @@
 .PHONY: all
 all:
-	gcc -o test main.c buddy.c
+	gcc -std=c11 -Wall -Wextra -o code main.c buddy.c
